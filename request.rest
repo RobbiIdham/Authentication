@@ -3,11 +3,11 @@ POST http://localhost:5000/users
 Content-Type: application/json
 
 {
-    "name": "John Doe",
-    "email": "johndoe@gmail.com",
-    "password": "admin123",
-    "confPassword": "admin123",
-    "role": "admin"
+    "name": "M fikri",
+    "email": "mrifki@gmail.com",
+    "password": "user123",
+    "confPassword": "user123",
+    "role": "user"
 }
 
 ###
@@ -34,3 +34,43 @@ Content-Type: application/json
 ###
 # Delete user by id
 DELETE http://localhost:5000/users/e425f984-4999-4707-8b50-f7ebdfb3ff24
+
+
+### Login admin
+POST http://localhost:5000/login
+Content-Type: application/json
+
+{   
+    "email": "johndoe@gmail.com",
+    "password": "admin123"
+}
+
+### Login user
+POST http://localhost:5000/login
+Content-Type: application/json
+
+{   
+    "email": "mrifki@gmail.com",
+    "password": "user123"
+}
+
+### Me
+GET http://localhost:5000/me
+
+### Logout user
+DELETE http://localhost:5000/logout
+
+###Get all products
+GET http://localhost:5000/products
+
+###Get Product by Id
+GET http://localhost:5000/products/ec955155-2dea-4c40-be51-216f6e242977
+
+###Post data product
+POST http://localhost:5000/products
+Content-Type: application/json
+
+{   
+    "name": "product 4",
+    "price": "200"
+}
