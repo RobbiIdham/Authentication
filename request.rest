@@ -63,8 +63,11 @@ DELETE http://localhost:5000/logout
 ###Get all products
 GET http://localhost:5000/products
 
-###Get Product by Id
+###Get Product by Id input dari user
 GET http://localhost:5000/products/ec955155-2dea-4c40-be51-216f6e242977
+
+###Get Product by Id input dari admin
+GET http://localhost:5000/products/00edf1a2-3663-4a5b-a71e-c95a9853535a
 
 ###Post data product
 POST http://localhost:5000/products
@@ -74,3 +77,15 @@ Content-Type: application/json
     "name": "product 4",
     "price": "200"
 }
+
+###Update data product
+PATCH http://localhost:5000/products/b43a6291-889d-4a32-b731-0259030ee559
+Content-Type: application/json
+
+{   
+    "name": "product update 2",
+    "price": "2000"
+}
+
+###Delete data product
+DELETE http://localhost:5000/products/ec955155-2dea-4c40-be51-216f6e242977
